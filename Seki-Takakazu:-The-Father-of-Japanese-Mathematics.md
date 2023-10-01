@@ -11,9 +11,15 @@ Seki Takakazu passed away in 1708 on December 5th due to an illness that overcam
 
 # Works Cited
 Encyclopædia Britannica, inc. (2023, September 8). Tokugawa period. Encyclopædia Britannica. https://www.britannica.com/event/Tokugawa-period
+
 First shogunate in Japan. First Shogunate in Japan. (n.d.). https://education.nationalgeographic.org/resource/first-shogunate-japan/
+
 Takakazu Seki - Biography. Maths History. (n.d.). https://mathshistory.st-andrews.ac.uk/Biographies/Seki/#:~:text=Takakazu%20Seki%20was%20a%20Japanese,Bernoulli%20numbers%20before%20Jacob%20Bernoulli.
+
 Wikimedia Foundation. (2023a, July 13). Yoshida Mitsuyoshi. Wikipedia. https://en.wikipedia.org/wiki/Yoshida_Mitsuyoshi#Notes
+
 Wikimedia Foundation. (2023b, August 29). Bernoulli number. Wikipedia. https://en.wikipedia.org/wiki/Bernoulli_number
+
 Wikimedia Foundation. (2023c, September 11). Tokugawa shogunate. Wikipedia. https://en.wikipedia.org/wiki/Tokugawa_shogunate#:~:text=The%20Tokugawa%20shogunate%20(%2F%CB%8Ct,Tokugawa%20bakufu
+
 Yu, A. C. (n.d.). Seki Takakazu - Japanese wiki corpus. Seki Takakazu - Japanese Wiki Corpus. https://www.japanesewiki.com/person/Takakazu%20SEKI.html
