@@ -49,3 +49,16 @@ The history of Japanese mathematics texts is a testament to the enduring curiosi
 This journey through history showcases the interplay between mathematical thought and cultural context. As Japan transformed from an agrarian society to a modern industrialized nation, its approach to mathematics adapted and diversified. Today, Japanese mathematics texts remain an integral part of mathematics education, both in Japan and around the world, thanks to their clarity and pedagogical excellence.
 
 The development of Japanese mathematics texts is a story of resilience, adaptability, and a commitment to the pursuit of mathematical knowledge. It is a testament to the enduring value of mathematics in society and the importance of preserving and sharing this knowledge for generations to come.
+
+# References
+“金王八幡宮.” Wikipedia, Wikimedia Foundation, 2 Sept. 2023, ja.wikipedia.org/wiki/%E9%87%91%E7%8E%8B%E5%85%AB%E5%B9%A1%E5%AE%AE. 
+
+A review of the history of Japanese mathematics - numdam.org. (n.d.). http://www.numdam.org/article/RHM_2001__7_1_137_0.pdf
+
+Encyclopædia Britannica, inc. (n.d.). Wasan. Encyclopædia Britannica. https://www.britannica.com/topic/wasan
+
+Fukagawa, H., & Rothman, T. (2012, February 2). Traditional Japanese mathematics: Wasan 和算. Naruhodo なるほど. http://naruhodo.weebly.com/blog/traditional-japanese-mathematics-wasan 
+
+Mathematical treasures of Japan in the edo period. (n.d.). https://maa.org/book/export/html/1438298 
+
+
