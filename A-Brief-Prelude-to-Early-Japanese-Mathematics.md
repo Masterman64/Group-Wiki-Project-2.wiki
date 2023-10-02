@@ -19,3 +19,4 @@ We shall go further into the complexities of early Japanese mathematics in the p
 # Works Cited
 
 * Wikimedia Foundation. (2023, July 31). Japanese mathematics. Wikipedia. https://en.wikipedia.org/wiki/Japanese_mathematics 
+* Encyclopædia Britannica, inc. (n.d.). Wasan. Encyclopædia Britannica. https://www.britannica.com/topic/wasan 
