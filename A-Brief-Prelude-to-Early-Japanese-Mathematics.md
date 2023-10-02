@@ -1,4 +1,5 @@
 ![](https://www.japan-guide.com/g19/740/4104_11.jpg)
+
 Figure 1: The Horyuji Temple, built in the Asuka period
 
 # Preface
