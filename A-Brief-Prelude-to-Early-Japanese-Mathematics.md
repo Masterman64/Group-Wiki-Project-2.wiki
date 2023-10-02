@@ -4,7 +4,7 @@ Figure 1: The Horyuji Temple, built in the Asuka period
 
 # Preface
 
-Early Japanese mathematics, also referred to as "wasan," has an interesting and unique chapter in the development of mathematical philosophy. Japan's mathematical development from the 5th to the 17th centuries was characterized by both isolation and adaptation, laying the groundwork for later developments and the adoption of Western mathematical concepts in the 17th century.
+Early Japanese mathematics, also referred to as "[wasan](https://www.japanesewiki.com/culture/Wasan%20(Japanese%20mathematics).html)," has an interesting and unique chapter in the development of mathematical philosophy. Japan's mathematical development from the 5th to the 17th centuries was characterized by both isolation and adaptation, laying the groundwork for later developments and the adoption of Western mathematical concepts in the 17th century.
 
 Japanese mathematicians made significant contributions to the field of mathematics throughout this formative period, which lasted from 450 to 1600 AD. The Japanese approach to mathematics was distinguished by empirical research and an emphasis on practical applications, in contrast to their Western counterparts who had created systematic frameworks and notational methods. These varied uses included work in astronomy, calendar calculations, surveying, and architecture.
 
