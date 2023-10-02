@@ -1,6 +1,20 @@
 # Influences from Chinese Mathematics
+In its earliest form, Japanese mathematics was rooted in Chinese mathematics from the 2nd century, primarily Zhoubi Suanjing (Translated as _The Gnomon of the Zhou Dynasty_) and [Jiuzhang Suanshu](https://mathshistory.st-andrews.ac.uk/HistTopics/Nine_chapters/) (Translated as _The Nine Chapters on the Mathematical Art_). While the original authors are not known, they arrived in Japan thanks to Lui Hui's Stum Jing Shi Shu (Best Translated as _Book of Documents_), which was meant to train bureaucrats (Ken’ichi, 2011). This book combined Zhoubi Suanjing and Jiuzhang Suanshu with other mathematical books available at the time (Ken’ichi, 2011). The following were the most notable contributions it made to Japanese Mathematics (O’Connor & Robertson, 2003):
+* Approximating Pi to 3.14 
+* Basic Arithmetic for whole numbers and fractions
+* Finding the areas of triangles, rectangles, circles, trapeziums
+* Proportions between fractions
+* Square and Cube Roots
+* Limits
+* Finding the volumes of prisms, pyramids, tetrahedrons, wedges, cylinders and truncated cones
+* A rule of double false position
+** Basically, giving two answers to a formula and then computing an approximation based on those guesses
+* Solving linear systems of equations
+* The Pythagorean Theorem (Known in the book as the Gougu Rule)
+* Solving Quadratic Equations with a Square-Root Algorithm
+
+![Figure 1 Section Describing What Would Be The Pythagorean Theorem in _Zhoubi Suanjing_](https://www.ndl.go.jp/math/e/data/R/c/1-1r.html)
 * Jiu Zhang during the eighth/ninth centuries
-* Lui Hui
 * Yang Hui's Suan Fa
 * Shen Kuo's Meng Ji Xi Tan
 * Zhu Shijie's Si Yuan Yu Jian
