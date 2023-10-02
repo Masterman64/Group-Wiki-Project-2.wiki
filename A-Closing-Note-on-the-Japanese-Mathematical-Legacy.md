@@ -20,4 +20,4 @@ As we say goodbye to this wiki, we want you to carry on your quest for knowledge
 
 Inspiring you to appreciate the beauty of mathematical thought, the cultural fusions that foster innovation, and the lasting impact of individuals who braved to delve into the mysteries of numbers and shapes is our hope for this view into the world of Japanese mathematics.
 
-#Works Cited
+# Works Cited
