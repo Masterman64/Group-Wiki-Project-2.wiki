@@ -1,4 +1,5 @@
 ![400px-Seki](https://github.com/Masterman64/Group-Wiki-Project-2/assets/145067957/66c5ca0f-aad1-4aff-9634-f39f4b57d9e6)
+
 Seki Takakazu. (2023, July 29). In Wikipedia. https://en.wikipedia.org/wiki/Seki_Takakazu
 
 
