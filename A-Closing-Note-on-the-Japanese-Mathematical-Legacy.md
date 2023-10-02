@@ -12,4 +12,11 @@ We came upon Mori Kambei and Yoshida Mitsuyoshi throughout our investigation; th
 
 # Jinkoki and Chinese Influences: A Confluence of Ideas
 
+We observed the fusion of ideas along the way, with old Chinese mathematical ideas making their way to Japan. Buddhism promoted the information interchange between Japan and its neighbors, which acted as a stimulant for the growth of Japanese mathematical ideas. This fusion of local customs and outside influences resulted in useful applications, such as calendar computations, surveying, and building, spurring innovation across a wide range of industries.
+
+We celebrate the rich tapestry of early Japanese mathematics in this synthesis of concepts, customs, and pioneering spirits. This mathematical history, which spans the formalization of mathematical theory to the empirical methods of solving real-world problems, illustrates the adaptability and durability of a society that values curiosity and creativity.
+
+As we say goodbye to this wiki, we want you to carry on your quest for knowledge by delving deeper into the complex world of mathematics and the significant influence of Japanese mathematical philosophy. We are drawn to learn more about the development of human knowledge by the legacies of Seki Takakazu, Mori Kambei, Yoshida Mitsuyoshi, and the persistent Chinese impacts on early Japanese mathematics.
+
+Inspiring you to appreciate the beauty of mathematical thought, the cultural fusions that foster innovation, and the lasting impact of individuals who braved to delve into the mysteries of numbers and shapes is our hope for this view into the world of Japanese mathematics.
 
