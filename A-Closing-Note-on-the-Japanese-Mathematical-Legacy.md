@@ -20,7 +20,7 @@ We came upon [Mori Kambei](https://en.wikipedia.org/wiki/Kambei_Mori) and [Yoshi
 
 Figure 2: A wood statue found in Japan dating back to the [Heian period](https://en.wikipedia.org/wiki/Heian_period)
 
-We observed the fusion of ideas along the way, with old Chinese mathematical ideas making their way to Japan. Buddhism promoted the information interchange between Japan and its neighbors, which acted as a stimulant for the growth of Japanese mathematical ideas. This fusion of local customs and outside influences resulted in useful applications, such as calendar computations, surveying, and building, spurring innovation across a wide range of industries.
+We observed the fusion of ideas along the way, with old Chinese mathematical ideas making their way to Japan. [Buddhism](https://en.wikipedia.org/wiki/Buddhism) promoted the information interchange between Japan and its neighbors, which acted as a stimulant for the growth of Japanese mathematical ideas. This fusion of local customs and outside influences resulted in useful applications, such as calendar computations, surveying, and building, spurring innovation across a wide range of industries.
 
 We celebrate the rich tapestry of early Japanese mathematics in this synthesis of concepts, customs, and pioneering spirits. This mathematical history, which spans the formalization of mathematical theory to the empirical methods of solving real-world problems, illustrates the adaptability and durability of a society that values curiosity and creativity.
 
