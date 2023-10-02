@@ -16,3 +16,6 @@ This page was written by Jessie Jones (Github name still shows Jacob Jones).
 
 # [Seki Takakazu: The Father of Japanese Mathematics](https://github.com/Masterman64/Group-Wiki-Project-2/wiki/Seki-Takakazu:-The-Father-of-Japanese-Mathematics)
 This page was written by Jake Turnage.
+
+# [A Closing Note on the Japanese Mathematical Legacy](https://github.com/Masterman64/Group-Wiki-Project-2/wiki/A-Closing-Note-on-the-Japanese-Mathematical-Legacy)
+This page was written by William Pano
