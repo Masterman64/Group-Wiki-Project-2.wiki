@@ -6,6 +6,8 @@ As we come to a close with our investigation of early Japanese mathematics, we d
 
 ![](https://upload.wikimedia.org/wikipedia/commons/b/b1/Seki_Kowa.jpg)
 
+Figure 1: An ink drawing of Seki Takakazu from the Ishikawa clan archives
+
 Seki Takakazu, referred to as the "Newton of Japan," was the illuminating figure who set the course of our trip. His groundbreaking work in algebra and calculus changed the face of mathematics in Japan. Seki left behind a lasting legacy that includes his profound mathematical discoveries as well as the systematic methods and notations he created that helped Japan become a formalized nation of mathematicians. His methods for resolving polynomial equations continue to stand as a tribute to his prowess in mathematics and serve as an example for future generations.
 
 # Mori Kambei and Yoshida Mitsuyoshi: Bridging Past and Present
