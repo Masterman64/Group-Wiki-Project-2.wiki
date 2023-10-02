@@ -1,4 +1,6 @@
-![Seki Takakazu. (2023, July 29). In Wikipedia. https://en.wikipedia.org/wiki/Seki_Takakazu](https://en.wikipedia.org/wiki/Seki_Takakazu#/media/File:Seki.jpeg)
+
+![400px-Seki](https://github.com/Masterman64/Group-Wiki-Project-2/assets/145067957/66c5ca0f-aad1-4aff-9634-f39f4b57d9e6)
+
 
 # Early Life
 Seki Takakazu was a mathematician during the [Edo Period](https://www.britannica.com/event/Tokugawa-period). Takakazu’s date of birth is unknown, but researchers have estimated he was born between 1635 and 1643. The lack of certainty about his birth, along with other information is due to his lineage being ended due to his son being exiled. At a young age, Seki Takakazu was adopted into the Seki family where he soon started to teach himself mathematics by reading a book written by [Yoshida Kōyū](https://en.wikipedia.org/wiki/Yoshida_Mitsuyoshi#Notes) called “Jinkoki”. As Takakazu aged further, his skills in mathematics allowed him to serve under the military government during the Edo period, the [Tokugawa Shogunate](https://www.nakasendoway.com/tokugawa-political-system/). He served by keeping and maintaining assets for the Shogun (military leader of a large armed force) of that time. Takakazu would later go on to make advancements to a Chinese mathematics system (Tengen jutsu) that influenced early Japanese mathematics. Takakazu would be the first mathematician to develop the theory of determinants and resultants.
@@ -9,7 +11,7 @@ Takakazu would be the first mathematician to develop the theory of determinants 
 # Death and Legacy
 Seki Takakazu passed away in 1708 on December 5th due to an illness that overcame him. Takakazu’s discoveries were passed down to his students in silence, but some records show that he even developed skills in calculus before [Isaac Newton](https://en.wikipedia.org/wiki/Isaac_Newton). Four years before his death Takakazu was granted the honor of Shogunate Samurai as well as the privilege of being the person who introduced the entertainers and speakers at royal events.
 
-# Works Cited
+# References
 Encyclopædia Britannica, inc. (2023, September 8). Tokugawa period. Encyclopædia Britannica. https://www.britannica.com/event/Tokugawa-period
 
 First shogunate in Japan. First Shogunate in Japan. (n.d.). https://education.nationalgeographic.org/resource/first-shogunate-japan/
