@@ -12,6 +12,8 @@ We came upon Mori Kambei and Yoshida Mitsuyoshi throughout our investigation; th
 
 # Jinkoki and Chinese Influences: A Confluence of Ideas
 
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/%E5%A4%A7%E6%97%A5%E5%A6%82%E6%9D%A52%2C_Vairocana%2C_Heian_period.jpg/800px-%E5%A4%A7%E6%97%A5%E5%A6%82%E6%9D%A52%2C_Vairocana%2C_Heian_period.jpg)
+
 We observed the fusion of ideas along the way, with old Chinese mathematical ideas making their way to Japan. Buddhism promoted the information interchange between Japan and its neighbors, which acted as a stimulant for the growth of Japanese mathematical ideas. This fusion of local customs and outside influences resulted in useful applications, such as calendar computations, surveying, and building, spurring innovation across a wide range of industries.
 
 We celebrate the rich tapestry of early Japanese mathematics in this synthesis of concepts, customs, and pioneering spirits. This mathematical history, which spans the formalization of mathematical theory to the empirical methods of solving real-world problems, illustrates the adaptability and durability of a society that values curiosity and creativity.
