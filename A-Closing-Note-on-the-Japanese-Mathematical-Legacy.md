@@ -12,7 +12,7 @@ Figure 1: An ink drawing of Seki Takakazu from the Ishikawa clan archives
 
 # Mori Kambei and Yoshida Mitsuyoshi: Bridging Past and Present
 
-We came upon [Mori Kambei](https://en.wikipedia.org/wiki/Kambei_Mori) and Yoshida Mitsuyoshi throughout our investigation; these two mathematicians had a profound impact on the development of Japanese mathematics. The mathematical community benefited greatly from Mori Kambei's contributions to problem-solving methods and mathematical notation. Through his work "Jinkoki," Yoshida Mitsuyoshi highlighted the field of geometry and mathematical exploration, connecting Japanese mathematics' history and future.
+We came upon [Mori Kambei](https://en.wikipedia.org/wiki/Kambei_Mori) and [Yoshida Mitsuyoshi](https://en.wikipedia.org/wiki/Yoshida_Mitsuyoshi) throughout our investigation; these two mathematicians had a profound impact on the development of Japanese mathematics. The mathematical community benefited greatly from Mori Kambei's contributions to problem-solving methods and mathematical notation. Through his work "Jinkoki," Yoshida Mitsuyoshi highlighted the field of geometry and mathematical exploration, connecting Japanese mathematics' history and future.
 
 # Jinkoki and Chinese Influences: A Confluence of Ideas
 
