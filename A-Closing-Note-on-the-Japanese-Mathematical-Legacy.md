@@ -21,3 +21,7 @@ As we say goodbye to this wiki, we want you to carry on your quest for knowledge
 Inspiring you to appreciate the beauty of mathematical thought, the cultural fusions that foster innovation, and the lasting impact of individuals who braved to delve into the mysteries of numbers and shapes is our hope for this view into the world of Japanese mathematics.
 
 # Works Cited
+
+* Wikimedia Foundation. (2023, July 31). Japanese mathematics. Wikipedia. https://en.wikipedia.org/wiki/Japanese_mathematics 
+* Encyclopædia Britannica, inc. (n.d.). Wasan. Encyclopædia Britannica. https://www.britannica.com/topic/wasan 
+* Yu, A. C. (n.d.). Wasan (Japanese mathematics) - Japanese wiki corpus. Wasan (Japanese mathematics) - Japanese Wiki Corpus. https://www.japanesewiki.com/culture/Wasan%20(Japanese%20mathematics).html 
