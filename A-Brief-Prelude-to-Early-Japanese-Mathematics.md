@@ -14,4 +14,6 @@ The early foundations laid the groundwork for the eventual creation of Wasan, a 
 
 We shall go further into the complexities of early Japanese mathematics in the pages of this wiki, investigating the ground-breaking concepts, creative minds, and cultural factors that influenced this extraordinary journey. Join us as we explore Wasan's secrets and follow its development from real-world applications to codified mathematics.
 
-# References
+# Works Cited
+
+* Wikimedia Foundation. (2023, July 31). Japanese mathematics. Wikipedia. https://en.wikipedia.org/wiki/Japanese_mathematics 
